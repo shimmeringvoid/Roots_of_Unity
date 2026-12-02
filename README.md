@@ -63,3 +63,7 @@ nl.plot_leaves(5)                     # the fractal for n = 5 with every visible
 ## Credits
 
 The shift property was found experimentally by Rafael Espericueta. The address system, proofs, checks, figures and code in this repository were produced with Claude (Anthropic); see the last section of the paper.
+
+## License
+
+Released under the [MIT License](LICENSE): free to use, copy, modify and redistribute, as long as the copyright notice is kept.
