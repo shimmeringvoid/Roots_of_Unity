@@ -8,7 +8,7 @@
 
 ![Figure 1](figures/fig1_addresses_n3.png)
 
-*Figure 1. Newton's method for $z^3 - 1$. Left: every leaf large enough to hold a label carries its address, and the arrows follow one orbit of leaves. Right: a zoom on one junction. (Click any figure for full resolution.)*
+**Figure 1.** Newton's method for $z^3 - 1$. Left: every leaf large enough to hold a label carries its address, and the arrows follow one orbit of leaves. Right: a zoom on one junction. (Click any figure for full resolution.)
 
 ## Contents
 
@@ -68,9 +68,9 @@ $N$ is a rational map of degree $n$. It commutes with the rotation $z \mapsto \r
 
 **Three standard facts.** We use the following, for which we refer to Milnor's book [[M]](#references).
 
-* **(F1)** *The Fatou set of $N$ is the set of points whose orbit converges to a root.* (Every component of the Fatou set of a rational map is eventually periodic, and a periodic component belongs to an attracting or parabolic basin, a Siegel disc or a Herman ring. A superattracting cycle contains a critical point, and each of the other kinds needs a critical point with an infinite forward orbit. Here the only critical orbits are the roots and $0\mapsto\infty$.) The complement, the Julia set, contains $0$ and $\infty$.
-* **(F2)** *A rational map sends each component of its Fatou set onto a component of its Fatou set, and this restriction is a proper map.* So it has a degree, and if the degree is one it is a conformal isomorphism.
-* **(F3)** *Böttcher's theorem.* If a root $\rho$ is the only critical point in the component $A$ of the Fatou set that contains it, there is a conformal isomorphism $\varphi : A \to \mathbb{D}$ onto the unit disc with $\varphi(\rho) = 0$ and $\varphi(N(z)) = \varphi(z)^2$ ([[M]](#references), Theorem 9.3). It is unique.
+* **(F1) The Fatou set.** The Fatou set of $N$ is the set of points whose orbit converges to a root. (Every component of the Fatou set of a rational map is eventually periodic, and a periodic component belongs to an attracting or parabolic basin, a Siegel disc or a Herman ring. A superattracting cycle contains a critical point, and each of the other kinds needs a critical point with an infinite forward orbit. Here the only critical orbits are the roots and $0\mapsto\infty$.) The complement, the Julia set, contains $0$ and $\infty$.
+* **(F2) Images of components.** A rational map sends each component of its Fatou set onto a component of its Fatou set, and this restriction is a proper map. So it has a degree, and if the degree is one it is a conformal isomorphism.
+* **(F3) Böttcher's theorem.** If a root $\rho$ is the only critical point in the component $A$ of the Fatou set that contains it, there is a conformal isomorphism $\varphi : A \to \mathbb{D}$ onto the unit disc with $\varphi(\rho) = 0$ and $\varphi(N(z)) = \varphi(z)^2$ ([[M]](#references), Theorem 9.3). It is unique.
 
 **Leaves.** A *leaf* is a connected component of the Fatou set. By (F1) all points of a leaf converge to the same root, whose index is the *colour* of the leaf. The leaf that contains $\rho_k$ is the *root leaf* $A_k$. By (F2), $N$ maps leaves onto leaves, and $N(A_k) = A_k$. The *depth* of a leaf $U$ is the least $d \ge 0$ for which $N^d(U)$ is a root leaf.
 
@@ -128,7 +128,7 @@ for the inverse of $N$ on wedge $s$. Since $W_s \subset \Omega \subset\Omega_t$ 
 
 ![Figure 2](figures/fig2_wedge_is_a_copy.png)
 
-*Figure 2. Lemma 2 for $n=3$. Wedge 0 (left) is mapped one-to-one onto the plane slit along the rays from roots 0 and 1 (right). The curve inside the wedge that is mapped to the third slit is drawn solid as well; together with the preimages of the segments from the origin to the roots (dashed) it divides the wedge into the pieces that go to the three wedges.*
+**Figure 2.** Lemma 2 for $n=3$. Wedge 0 (left) is mapped one-to-one onto the plane slit along the rays from roots 0 and 1 (right). The curve inside the wedge that is mapped to the third slit is drawn solid as well; together with the preimages of the segments from the origin to the roots (dashed) it divides the wedge into the pieces that go to the three wedges.
 
 **Lemma 3 (where the leaves sit).**
 
@@ -172,13 +172,15 @@ The address of the root leaf $A_k$ is the one-letter word $k$. Write $\sigma$ fo
 
 *Proof.* (i) is immediate from the definition, because $N(U)$ has depth $d-1$ and the same colour.
 
-The main step is this. *Let $V$ be a leaf that is not a root leaf. Then for each $s$ there is exactly one leaf in $W_s$ that $N$ maps onto $V$, namely $g_s(V)$, and $N: g_s(V)\to V$ is a conformal isomorphism.* Indeed $V \subset \Omega$ by Lemma 3(a), so $g_s(V)$ is defined. If $U$ is a leaf with $N(U) = V$, then $U$ is not a root leaf, so it lies in some wedge $W_s$, and each of its points satisfies $z = g_s(N(z))$; hence $U \subset g_s(V)$. Conversely $g_s(V)$ is connected and lies in the Fatou set, so it is contained in a single leaf $U'$; then $N(U')$ is a leaf that meets $V$, so $N(U') = V$, and by what was just said $U' \subset g_s(V)$. Thus $U' = g_s(V)$, it is the only leaf in $W_s$ that is mapped onto $V$, and on it $N$ is the inverse of $g_s$.
+**Main step.** Let $V$ be a leaf that is not a root leaf. Then for each $s$ there is exactly one leaf in $W_s$ that $N$ maps onto $V$, namely $g_s(V)$, and $N: g_s(V)\to V$ is a conformal isomorphism.
+
+Indeed $V \subset \Omega$ by Lemma 3(a), so $g_s(V)$ is defined. If $U$ is a leaf with $N(U) = V$, then $U$ is not a root leaf, so it lies in some wedge $W_s$, and each of its points satisfies $z = g_s(N(z))$; hence $U \subset g_s(V)$. Conversely $g_s(V)$ is connected and lies in the Fatou set, so it is contained in a single leaf $U'$; then $N(U')$ is a leaf that meets $V$, so $N(U') = V$, and by what was just said $U' \subset g_s(V)$. Thus $U' = g_s(V)$, it is the only leaf in $W_s$ that is mapped onto $V$, and on it $N$ is the inverse of $g_s$.
 
 Consequently, for every $d\ge1$, the map that sends a leaf $U$ to the pair (wedge of $U$, $N(U)$) is a bijection from the leaves of depth $d+1$ onto the pairs (wedge, leaf of depth $d$). By Lemma 3(c) the leaves of depth 1 correspond bijectively to the pairs $(s,k)$ with $k\notin\lbrace s, s+1\rbrace$, and $N$ maps each of them isomorphically onto a root leaf. Statements (ii) to (v) follow by induction on the depth. $\blacksquare$
 
-**Reading an address off a single orbit.** In practice one does not follow a leaf but a point. Let $z$ be a point of the Fatou set and let $s_j$ be the wedge that contains $N^j(z)$. If the orbit converges to $\rho_k$, then by Lemma 3 the symbols $s_j$ belong to $\lbrace k-1,k\rbrace$ from the moment the orbit enters $A_k$ (a point on the ray $R_k$ itself may be given either symbol), and the last symbol before that moment does not. So:
+**Reading an address off a single orbit.** In practice one does not follow a leaf but a point. Let $z$ be a point of the Fatou set and let $s_j$ be the wedge that contains $N^j(z)$. If the orbit converges to $\rho_k$, then by Lemma 3 the symbols $s_j$ belong to $\lbrace k-1,k\rbrace$ from the moment the orbit enters $A_k$ (a point on the ray $R_k$ itself may be given either symbol), and the last symbol before that moment does not. So we have the following rule.
 
-> *the address of the leaf of $z$ is the itinerary $s_0 s_1 s_2\dots$ cut after its last symbol outside $\lbrace k-1, k\rbrace$, followed by $k$.*
+> The address of the leaf of $z$ is the itinerary $s_0 s_1 s_2\dots$ cut after its last symbol outside $\lbrace k-1, k\rbrace$, followed by $k$.
 
 This is the function `address` in [`newton_leaves.py`](newton_leaves.py). For example, for $n = 3$ the point $z = -0.584 - 0.131i$ has itinerary $1, 2, 0, 1, 1, 2, 2, 2, \dots$ and converges to root 2, so it lies in the leaf $120\cdot 2$.
 
@@ -210,7 +212,7 @@ We say that a leaf $U$ *touches* a point $p$ if $p$ lies on the boundary of $U$.
 
 **(b)** Exactly $n(n-1)$ leaves touch the origin: the $n$ root leaves and the $n(n-2)$ leaves $V_{s,k}$ of depth 1. Each of them contains exactly one of the $n(n-1)$ arcs of $N^{-1}(L_0\cup\dots\cup L_{n-1})$ that end at the origin. These arcs leave the origin in the directions $2\pi j/(n(n-1))$, $j\in\mathbb{Z}/n(n-1)$, and the arc with $j = s(n-1)+t$, $0\le t\le n-2$, lies in $A_s$ if $t = 0$ (it is the ray $R_s$) and in $V_{s,s-t}$ if $t\ge 1$.
 
-*Proof.* (a) First an observation. Near $\infty$ the map $N$ is a homeomorphism onto a neighbourhood of $\infty$, and for $\vert z\vert\ge1$ we have $\vert N(z) - \tfrac{n-1}{n}z\vert \le \tfrac1n$. So there is $M_0$ such that every $w$ with $\vert w\vert \gt M_0$ has exactly one preimage with $\vert z\vert\ge 1$, its *large preimage*, and it is close to $\tfrac{n}{n-1}w$. For $w$ in the connected set $W_t\cap\lbrace \vert w\vert \gt M_0\rbrace\subset\Omega$ the large preimage depends continuously on $w$ and never lies on a ray, so it stays in one wedge. When $w$ is on the bisector of $W_t$, the reflection in that bisector permutes the preimages of $w$ and must fix the large one, which therefore lies on the bisector too. So: *if $\vert z\vert\ge 1$, $N(z)\in\Omega$ and $\vert N(z)\vert \gt M_0$, then $z$ and $N(z)$ lie in the same wedge.*
+*Proof.* (a) First an observation. Near $\infty$ the map $N$ is a homeomorphism onto a neighbourhood of $\infty$, and for $\vert z\vert\ge1$ we have $\vert N(z) - \tfrac{n-1}{n}z\vert \le \tfrac1n$. So there is $M_0$ such that every $w$ with $\vert w\vert \gt M_0$ has exactly one preimage with $\vert z\vert\ge 1$, its *large preimage*, and it is close to $\tfrac{n}{n-1}w$. For $w$ in the connected set $W_t\cap\lbrace \vert w\vert \gt M_0\rbrace\subset\Omega$ the large preimage depends continuously on $w$ and never lies on a ray, so it stays in one wedge. When $w$ is on the bisector of $W_t$, the reflection in that bisector permutes the preimages of $w$ and must fix the large one, which therefore lies on the line of the bisector, and on the bisector itself because it is close to $\tfrac{n}{n-1}w$. In short: if $\vert z\vert\ge 1$, $N(z)\in\Omega$ and $\vert N(z)\vert \gt M_0$, then $z$ and $N(z)$ lie in the same wedge.
 
 Now suppose a leaf $U$ that is not a root leaf touches $\infty$, and let $W_s$ be its wedge. Since $N$ is continuous on the sphere and fixes $\infty$, the leaf $N(U)$ touches $\infty$ as well. Choose $z\in U$ with $\vert z\vert\ge1$ and $\vert N(z)\vert \gt M_0$; because $U$ is open we can also arrange that $N(z)$ is not on any $L_j$. By the observation, $N(z)\in W_s$. If $N(U)$ were a root leaf $A_k$, then $U = V_{s,k}$ with $k\notin\lbrace s,s+1\rbrace$, and $N(z)$ would be a point of $A_k\cap W_s$, which is empty by Lemma 3(a). So $N(U)$ is again a leaf that is not a root leaf and touches $\infty$. Repeating the argument, no iterate of $U$ is a root leaf, which contradicts the fact that every leaf has finite depth.
 
@@ -251,13 +253,13 @@ Reading the proposition from the point of view of one leaf gives the picture pro
 
 ![Figure 3](figures/fig3_junction_tree.png)
 
-*Figure 3. The junction tree. Left: $n=3$, one lens per edge. Right: $n=5$, three lenses per edge.*
+**Figure 3.** The junction tree. Left: $n=3$, one lens per edge. Right: $n=5$, three lenses per edge.
 
 So here is how to read an address from the picture, with no iteration:
 
-> *Start at the origin and walk to the leaf through the junction tree. At each junction, the bundle of $n-2$ lenses that follows the old leaf of colour $s$ (counter-clockwise) leads to child $s$; write down $s$. When you arrive, write down the colour of the leaf.*
+> Start at the origin and walk to the leaf through the junction tree. At each junction, the bundle of $n-2$ lenses that follows the old leaf of colour $s$ (counter-clockwise) leads to child $s$; write down $s$. When you arrive, write down the colour of the leaf.
 >
-> *Newton's map deletes the first step of the walk.*
+> Newton's map deletes the first step of the walk.
 
 At the origin the old leaves are the root leaves, so the first symbol is simply the wedge. At a junction you have just walked into, the lens you arrived through is old; going round counter-clockwise from it the colours go down by one from each leaf to the next, and every $(n-1)$-st leaf is old.
 
@@ -300,7 +302,7 @@ If $x = us$ is not empty, then $G_x$ maps $A_k\setminus L_k$ conformally onto th
 
 ![Figure 4](figures/fig4_internal_rays.png)
 
-*Figure 4. Internal rays for $n=3$ in the root leaf 0 and in the lens $0\cdot2$, and the junctions they land on.*
+**Figure 4.** Internal rays for $n=3$ in the root leaf 0 and in the lens $0\cdot2$, and the junctions they land on.
 
 Comparing with Corollary 7(c): the junctions on the rim of a leaf are exactly the landing points of its rays with angles $p/2^m$, and *the name of a rim junction is its internal angle written in binary* (after the name of the leaf, with $k$ for 0 and $k-1$ for 1). For the root leaf 0 of $z^3-1$, for instance, the ray of angle $3/8 = 0.011$ lands on the junction $02$.
 
@@ -313,7 +315,7 @@ Two remarks.
 
 ![Figure 5](figures/fig5_addresses_n4_n5.png)
 
-*Figure 5. The same addresses for $n=4$ and $n=5$.*
+**Figure 5.** The same addresses for $n=4$ and $n=5$.
 
 **General $n$.** Nothing in Sections 3 to 6 depends on $n$ beyond $n\ge3$. What changes with $n$ is the number $n-2$ of lenses in a bundle and their colours: in wedge $s$, and more generally in the bundle that leads to child $s$ of any junction, the colours are $s-1, s-2, \dots, s+2$ counter-clockwise, all colours except the two that bound the wedge.
 
